@@ -2,18 +2,18 @@
 
 Ph.D. student in Civil and Construction Engineering at Oregon State University.
 
-My research focuses on off-site construction, construction safety, and data-driven decision support. I also develop software tools and explore applications of AI agents, automation, and interactive systems.
+My research focuses on off-site construction, construction safety, and data-driven decision support. I also build open-source engineering tools, self-hosted utilities, and interactive AI systems.
 
 ## Academic Profiles
 
 - [Academic Website](https://qichangdai.pages.dev/)
 - [Google Scholar](https://scholar.google.com/citations?user=8487JbYAAAAJ&hl=en)
 
-## Live Engineering Tools
+## Open-Source Software
 
-- [Equipment Productivity Explorer](https://qichangdai.pages.dev/teaching/portfolio/#explorer) — Heavy civil equipment planning and fleet productivity.
-- [Interactive CPM Schedule Explorer](https://qichangdai.pages.dev/teaching/engineering-planning/#explorer) — Construction scheduling and critical path analysis.
+- [Construction Engineering Tools](https://github.com/daiq-bot/construction-engineering-tools) - Zero-dependency browser calculators for heavy civil equipment productivity and Critical Path Method (CPM) scheduling ([Live Demo](https://daiq-bot.github.io/construction-engineering-tools/)).
+- [ElectronicDealHunter](https://github.com/daiq-bot/electronic-deal-hunter) - Self-hosted Python standard-library system for multi-channel hardware listing ingestion, rule-based filtering, and four-tier market valuation.
 
 ## Selected Technical Projects
 
-My [technical portfolio](https://github.com/daiq-bot/personal-projects) documents selected projects in engineering applications, AI-assisted decision support, software development, and automation.
+- [Technical Portfolio (`personal-projects`)](https://github.com/daiq-bot/personal-projects) - Overview, architecture notes, and demos for five selected technical projects.
